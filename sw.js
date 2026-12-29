@@ -1,4 +1,4 @@
-const VER='my96c5n1',M={html:'text/html;charset=utf-8',css:'text/css',js:'text/javascript',json:'application/json',svg:'image/svg+xml',png:'image/png',jpg:'image/jpeg',webp:'image/webp',ttf:'font/ttf',woff2:'font/woff2',mp4:'video/mp4',vtt:'text/vtt',mp3:'audio/mpeg',glb:'model/gltf-binary'};
+const VER='my97cs85',M={html:'text/html;charset=utf-8',css:'text/css',js:'text/javascript',json:'application/json',svg:'image/svg+xml',png:'image/png',jpg:'image/jpeg',webp:'image/webp',ttf:'font/ttf',woff2:'font/woff2',mp4:'video/mp4',vtt:'text/vtt',mp3:'audio/mpeg',glb:'model/gltf-binary'};
 const B=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));let R=null,K=null;
 const sleutel=async()=>{if(K)return K;const a=await caches.open('code'),r=await a.match('code');if(!r)return null;R=B(await r.text());return K=await crypto.subtle.importKey('raw',R,'AES-GCM',false,['decrypt'])};
 self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
